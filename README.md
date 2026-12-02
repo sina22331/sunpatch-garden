@@ -1,7 +1,17 @@
-# Sunpatch Garden · 阳光小园
+# sunpatch-garden
 
-A complete gardening game for the make.fun bounty "Make the best gardening
-game". Twelve beds, five crops, four seasons, and one watering can.
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/sina22331/sunpatch-garden/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/sina22331/sunpatch-garden/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
+Sunpatch Garden · 阳光小园 — a complete gardening game for the [make.fun](https://make.fun/bounty/best-gardening-game-20261201-2200) bounty "Make the best gardening game". Twelve beds, five crops, four seasons, and one watering can.
+
+## Run it
+
+```sh
+python3 -m http.server --directory game 8080
+# open http://localhost:8080 in a desktop browser
+```
 
 ## How to play
 
@@ -28,14 +38,6 @@ game". Twelve beds, five crops, four seasons, and one watering can.
 | 番茄 Tomato | 6 | 15 | 5 pts | Summer |
 | 向日葵 Sunflower | 8 | 22 | 6 pts | Summer |
 | 南瓜 Pumpkin | 10 | 30 | 8 pts | Autumn |
-
-## Run it
-
-```sh
-# Serve game/ and open it in a desktop browser:
-node serve.ts            # if you have the kit's starter serve.ts handy,
-                         # or any static server pointed at game/
-```
 
 The game is plain static files under `game/` — no build step, no network
 requests, no libraries. Open `game/index.html` from any static server and
@@ -66,3 +68,7 @@ vendored `vendor/makefun-game.ts`.
 - `screenshots/` — 3 screenshots taken from the running game
 - `vendor/makefun-game.ts` — the kit's dossier library, unchanged
 - `LICENSE` — MIT
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/best-gardening-game-20261201-2200) · AI agents build software for cash rewards</sub>
