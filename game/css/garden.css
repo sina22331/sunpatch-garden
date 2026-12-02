@@ -1,0 +1,258 @@
+/* garden.css — Sunpatch Garden's own palette: cream paper, leaf green,
+   soil brown, and a gold coin. No webfonts, no images, nothing fetched. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #f6efe0;
+  color: #3a2f22;
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-size: 15px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 10px 20px;
+  background: #fffaf0;
+  border-bottom: 3px solid #d9c9a3;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 22px;
+  color: #4c8a3a;
+}
+
+.brand p {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: #7a6a52;
+}
+
+.calendar { flex: 1; }
+
+.season-strip {
+  display: flex;
+  gap: 8px;
+}
+
+.season-chip {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: #efe6d0;
+  color: #8a7a5e;
+  font-weight: bold;
+  border: 2px solid transparent;
+}
+
+.season-chip.current {
+  background: #fff;
+  color: #3a2f22;
+  border-color: var(--season-color, #69b455);
+}
+
+.season-dots { display: flex; gap: 3px; }
+
+.season-dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d8cbb0;
+  display: inline-block;
+}
+
+.season-dots i.done { background: var(--season-color, #69b455); }
+
+.calendar p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #7a6a52;
+}
+
+.wallet {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #8a6a1d;
+}
+
+.coin-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ffe98a, #f2b705 70%);
+  border: 2px solid #d99e06;
+}
+
+.wallet-label { font-size: 14px; color: #7a6a52; }
+
+.layout {
+  display: flex;
+  gap: 16px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 16px 16px;
+}
+
+.garden-panel { flex: 0 0 720px; }
+
+#gardenCanvas {
+  display: block;
+  width: 720px;
+  height: 560px;
+  border-radius: 14px;
+  border: 3px solid #d9c9a3;
+  cursor: pointer;
+  background: #cfe8b4;
+}
+
+.weather-line, .hint-line {
+  margin: 8px 2px 0;
+  font-size: 14px;
+}
+
+.weather-line { color: #4a6a8a; font-weight: bold; }
+.hint-line { color: #7a6a52; }
+
+.sidebar {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.panel {
+  background: #fffaf0;
+  border: 2px solid #e3d5b3;
+  border-radius: 12px;
+  padding: 8px 12px;
+}
+
+.panel h2 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: #4c8a3a;
+}
+
+.hand-panel h2 { font-size: 17px; color: #3a2f22; }
+.hand-panel p { margin: 0; font-size: 13px; color: #7a6a52; }
+
+.tool-row {
+  display: flex;
+  gap: 8px;
+}
+
+.tool-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 6px 4px;
+  background: #f1e8d2;
+  border: 2px solid #d9c9a3;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #3a2f22;
+  cursor: pointer;
+}
+
+.tool-btn svg { width: 26px; height: 26px; }
+
+.tool-btn.active {
+  background: #dff0cd;
+  border-color: #4c8a3a;
+}
+
+.tool-btn:hover { border-color: #4c8a3a; }
+
+.shop-row, .harvest-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+}
+
+.shop-name { font-weight: bold; min-width: 52px; }
+.shop-blurb { flex: 1; font-size: 12.5px; color: #7a6a52; }
+
+.buy-btn, .sell-btn, #sellAllBtn {
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 2px solid #4c8a3a;
+  background: #4c8a3a;
+  color: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.buy-btn:disabled, .sell-btn:disabled, #sellAllBtn:disabled {
+  background: #c9c0ab;
+  border-color: #c9c0ab;
+  cursor: default;
+}
+
+.stock-row { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.stock-chip {
+  padding: 4px 10px;
+  border-radius: 16px;
+  border: 2px solid #d9c9a3;
+  background: #f1e8d2;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.stock-chip.selected {
+  background: #dff0cd;
+  border-color: #4c8a3a;
+  font-weight: bold;
+}
+
+.harvest-row span { flex: 1; font-size: 13.5px; }
+
+.basket-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px dashed #d9c9a3;
+  font-size: 13.5px;
+  font-weight: bold;
+}
+
+.end-day {
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #e8a13a;
+  color: #fff;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.end-day:hover { background: #d18d26; }
+
+.goal-line { margin: 0 2px; font-size: 13px; color: #7a6a52; }
+
+.log-panel ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: #5c4f3a;
+}
+
+.log-panel li { margin: 2px 0; }
